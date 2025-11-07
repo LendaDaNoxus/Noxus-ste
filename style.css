@@ -1,0 +1,104 @@
+/*
+========================================
+ESTILOS DE AUTENTICAÇÃO (LOGIN/CADASTRO)
+========================================
+*/
+
+.logo-link {
+    text-decoration: none; /* Remove sublinhado do link do logo */
+}
+
+.auth-page {
+    padding: 60px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px); /* 80px é a altura aprox. do header */
+}
+
+.auth-container {
+    background-color: #111111;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.auth-container h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.auth-container p {
+    font-size: 16px;
+    color: #A0A0A0;
+    margin-top: 8px;
+    margin-bottom: 32px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #FAFAFA;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    background-color: #050505;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 16px;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #00FF99; /* Destaque verde neon */
+    box-shadow: 0 0 0 3px rgba(0, 255, 153, 0.2);
+}
+
+.form-group input::placeholder {
+    color: #707070;
+}
+
+.btn-block {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.auth-footer {
+    margin-top: 32px;
+    font-size: 14px;
+    color: #A0A0A0;
+}
+
+.auth-footer a {
+    color: #00FF99; /* Verde neon */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
